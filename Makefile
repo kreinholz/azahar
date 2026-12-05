@@ -28,6 +28,7 @@ LIB_DEPENDS=	libboost_iostreams.so:devel/boost-libs \
 		libenet.so:net/enet \
 		libfaad.so:audio/faad \
 		libfmt.so:devel/libfmt \
+		libglslang.so:graphics/glslang \
 		libinih.so:devel/inih \
 		libSoundTouch.so:audio/soundtouch \
 		libxxhash.so:devel/xxhash \
