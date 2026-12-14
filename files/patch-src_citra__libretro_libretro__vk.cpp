@@ -1,6 +1,6 @@
---- src/citra_libretro/libretro_vk.cpp.orig
+--- src/citra_libretro/libretro_vk.cpp.orig	2026-11-29 18:50:54 UTC
 +++ src/citra_libretro/libretro_vk.cpp
-@@ -101,7 +101,7 @@
+@@ -101,7 +101,7 @@ bool CreateVulkanDevice(struct retro_vulkan_context* c
      AddExtensionIfAvailable(enabled_exts, available_exts,
                              VK_EXT_EXTERNAL_MEMORY_HOST_EXTENSION_NAME);
      AddExtensionIfAvailable(enabled_exts, available_exts, VK_EXT_TOOLING_INFO_EXTENSION_NAME);
